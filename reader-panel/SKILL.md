@@ -157,21 +157,21 @@ Fix what most readers asked for. Before any panel sees the new version, check it
 
 ## When scores plateau: the writers' room
 
-A panel tells you how a piece reads. It is much weaker at telling you how to make it better, and weakest at naming what is missing. When the average has stayed flat for two rounds and the panel keeps finding the same small faults, stop running panels and convene a writers' room: a few AI specialists who read the draft as makers, not as buyers, and propose changes.
+**Why.** Every panel reader is asked to read cold, score, and say where they would stop. So panels report friction. Fixing friction lifts a piece to "nothing wrong with it", and then the score stops moving. Readers love a piece for its peaks, and nobody on a panel is asked to build those. When the average has stayed flat for two rounds and the panel keeps finding the same small faults, stop running panels and convene a writers' room: AI writers who read the draft as makers, not as buyers, and propose what to add, not only what to fix.
 
-**Who sits in it.** Three to five specialists, each a brand-new agent with only the text, a one-paragraph note on who the piece is for, and its brief (`templates/writers-room-brief.md`):
-- **Editor:** a senior editor in this category. Structure, pacing, point of view, what to cut, what the book is really about.
-- **Writer in the genre:** someone who has published work of this kind. How they would solve the hardest scene or section, where the story or argument goes slack, which promise the opening makes and fails to keep.
-- **Critic:** a reviewer for a serious outlet. What is fresh, what is borrowed, what a hostile review would say, and what would make it memorable.
-- Optional: a **reader advocate** for the core audience, or a **subject expert** for non-fiction.
+**Who.** About a dozen simulated writers, each a distinct craft, so the ideas come from different toolkits. For a novel, for example: a literary novelist, a structure specialist, a thriller writer, a screenwriter, a playwright, a poet, a speculative-fiction writer, a comic novelist, a developmental editor, plus two or three core readers of the target audience. For non-fiction, swap in a narrative non-fiction writer, a long-form journalist, a speechwriter, a teacher and a subject expert. Briefs are in `templates/writers-room-brief.md`.
 
-**How to brief them.** No scores. Each gives their top three to five changes, most important first, each tied to chapters or sections, each marked as a step change (structure, who it is about, the central dilemma) or polish. Each must also answer: what is missing that the piece needs, and what must not be touched because it is the best thing in it. Like panel readers, they never see each other's notes, earlier versions or the panel's reports, so you get independent ideas, not one idea repeated.
+**How.** Each writer is a brand-new agent, reads the whole piece cold and alone, and never sees the others, the panel's reports or earlier versions. The brief asks for no score and no list of complaints. It asks for:
+- the piece's three peaks (the moments that work best, and why),
+- concrete proposals to raise or add peaks: scenes, images, turns, risks, each tied to a chapter, each with a few sample lines showing how it would read,
+- what must not be touched,
+- where the piece tells the reader what to think instead of letting the story show it.
 
-**How to merge.** Put the proposals side by side. Ideas that two or more specialists reached on their own go to the top. Sort them as in Step 5 into fixable and trade-off, and drop any that would damage what the core readers loved most. Pick one coherent package: a few changes that fit together, not every idea at once.
+**Merge.** Cluster the proposals and rank them by how many writers reached the same idea independently. Convergence is the signal. In our run, 12 of 13 writers separately said to cut the narrator's verdicts (the places where the book tells you what a scene meant), and 10 of 13 named the same page as the best in the book. An idea one writer loves is a maybe; an idea most of them reached alone is the next job. Sort the top ideas into fixable and trade-off as in Step 5, and drop anything that would damage what several writers named as the best.
 
-**Then test it.** The room's ideas are proposals, not results. Make the package as version B and run it against the current draft as a matched A/B with fresh readers (rule 1, rule 4). Keep it only if it wins by more than the wobble, or clearly improves the counts (fewer readers stopping, fewer sags).
+**Then test it.** Write the top ideas into the piece as one build, version B, and run it against the current draft as a matched A/B with a fresh panel (rule 1, rule 4). The room's ideas are proposals, not results. Keep the build only if it wins by more than the wobble, or clearly improves the counts.
 
-**What we found.** In our runs, the writers' room produced better ideas than the panel's "one point more" lists: more structural, more specific, more surprising. But when we built and tested them, the score stayed flat within the wobble. The change that finally moved the book came from one human reader who said what neither the panel nor the room had: it was not clear what the author wanted to say, and they wanted to feel more for the characters. Use the room to generate options; use real readers to find what is missing.
+**What we found.** The writers' room produced better ideas than any panel had: more specific, more structural, more surprising. The build improved the reading experience (fewer sags, more readers hooked). But the overall score tied with the earlier draft, within the wobble. The writers had spotted the stated morals, which a human reader later confirmed. What none of them named was the missing arc: it was not clear what the author wanted to say, and the human reader wanted to feel more for the characters. That human note drove the change that mattered. Use the room to generate peaks and options; use real readers to find what is missing.
 
 ## Beyond books
 
@@ -246,7 +246,7 @@ Other open skills and tools already do parts of this well, and some of their ide
 - `templates/title-test-brief.md`: the brief for a title, subtitle or hook test.
 - `templates/short-form-brief.md`: the reader brief for an article, post, newsletter, talk or script (feed or inbox first, then the opening, then the whole piece).
 - `templates/specialist-briefs.md`: continuity reader, fact checker, first-pages (first-screen) reader and gatekeeper.
-- `templates/writers-room-brief.md`: briefs for the editor, writer in the genre and critic in a writers' room.
+- `templates/writers-room-brief.md`: the writers' room brief (peaks, proposals with sample lines, no score), example crafts, and how to merge by convergence.
 - `templates/personas-example.tsv`: an example panel of 9 groups x 3 readers for a general-audience novel, plus notes on adapting it.
 - `templates/results-summary.md`: the layout of a results page.
 - `scripts/tally.py`: counts the data blocks in a folder of reports (full reads, short-form reads and first-screen readers; `--unit section` for pieces without chapters).

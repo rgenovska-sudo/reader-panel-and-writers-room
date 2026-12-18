@@ -2,7 +2,7 @@
 
 Two skills for authors and content creators who use Claude to get honest feedback on their work before it goes public.
 
-- **reader-panel**: runs a panel of fresh AI readers on a book, article, newsletter, talk or script. Each reader plays a specific person, reads the whole piece cold and fills in the same report. You learn where attention drops, who the piece is for, which title works, and whether version B really beats version A. Includes reader briefs, a writers' room (AI editor, writer and critic proposing changes when scores plateau), an example panel, a results page layout and a small script that counts the reports.
+- **reader-panel**: runs a panel of fresh AI readers on a book, article, newsletter, talk or script. Each reader plays a specific person, reads the whole piece cold and fills in the same report. You learn where attention drops, who the piece is for, which title works, and whether version B really beats version A. Includes reader briefs, a writers' room (about a dozen AI writers of different crafts who propose peaks, not complaints, when scores plateau), an example panel, a results page layout and a small script that counts the reports.
 - **draft-review**: how to review a draft and give calibrated feedback: fresh eyes, a scale anchored to published work, the promise check, the one thread, stories before messages, characters who change through action, human readers outranking AI readers, and when a full panel is worth its cost.
 
 Both came out of one author's real work: rewriting a novel through many rounds of AI reader panels, and testing articles before posting them.

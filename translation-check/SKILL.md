@@ -44,9 +44,9 @@ Don't translate sentence by sentence and fix later. For each chapter:
 2. **Write the target text scene by scene,** the way a native novelist (or columnist, or speechwriter) would tell that scene. Use the target language's word order. Split, merge and reorder sentences freely. Replace literal images with the target language's own idiom (English "with a straight face" is not translated word for word into Bulgarian; it becomes „без да му трепне окото“). Keep each character's voice: a child stays a child, slang stays slang.
 3. **Keep the glossary** (rule 1) and any lines a reader has already approved, word for word.
 4. **Then, as a separate step, check meaning against the source, line by line** (rule 3). Free writing drifts in a typical way: qualifiers get dropped and verbs get flattened ("could barely bring herself to say it" turns into plain "said it"; "was allowed to look" turns into "looked"). In our one-chapter test this check found two such slips, both fixed. The author, a native speaker, read the old and the rewritten chapter side by side and called the rewrite "much better" at once; that one chapter did more than the 301 patches.
-5. **Finally, one read for leftover source-language sentence shapes** (rule 5).
+5. **Finally, one read for leftover source-language sentence shapes** (rule 5), and one read aloud (rule 9).
 
-**Pilot before the book.** Do one chapter this way and give it to a real native reader blind, side by side with the old version, labelled only A and B (see step 11). Only then redo the book. A whole-book rewrite is several full reads, so the pilot is also the cheap way to find out whether it's worth it.
+**Pilot before the book.** Do one chapter this way and give it to a real native reader blind, side by side with the old version, labelled only A and B (see step 13). Only then redo the book. A whole-book rewrite is several full reads, so the pilot is also the cheap way to find out whether it's worth it.
 
 This is close to what published research and other open translation skills found: a separate step that rewrites the draft as natural prose clearly improves long translations (Briakou et al., "Translating Step-by-Step", WMT 2024), AI literary translations come out more literal than human ones (Zhang et al., 2024), and the best open literary-translation skill we found works by scene from a short voice brief, reads once against the source and once aloud (github.com/deprav1/literary-translation-skills).
 
@@ -104,20 +104,38 @@ Ask the cold editor for a score from 1 to 10 against published books translated 
 
 Two fresh editors on the same text will differ by a few tenths. Treat a change under about half a point as noise. The counts are steadier than the score: "notes per chapter" and "hard errors" falling from one pass to the next mean more than 6.5 versus 6.8.
 
+### 8. A voice brief for every character, before chapter one
+
+Before the first chapter, write one short entry per speaking character: how they talk (short or long sentences, slang, formal, dry, warm), their age and background as it shows in speech, which particles or swear words they would and would never use, who says ти or Вие (or the equivalent) to whom, and any lines or phrases that must recur word for word through the book (a motto, a rule, a running joke). Put the voice brief in every prompt with the glossary. Without it, every character drifts towards the same polite, even voice, and that is one of the first things a native reader feels.
+
+### 9. Read it aloud
+
+After the rewrite, read each chapter as speech: aloud, or have a fresh agent read it as if performing it for an audiobook. Rewrite anything a person would stumble over saying: tongue-twisting clusters, a sentence that runs out of breath, three of the same ending in a row, dialogue no one would say out loud. Prose that is easy to say is easy to read.
+
+### 10. Keep a decisions log
+
+Keep one running file of every choice made along the way that isn't a name: how a recurring image was rendered, which idiom replaced which English one, a tense used for a flashback, how a made-up word is written, why a note was rejected. Give it to every later chapter. A choice made in chapter 3 has to be the same in chapter 30, and with fresh agents per chapter only the log carries it. When the reader marks something, it goes into the log or the language sheet the same day.
+
+### 11. Note source problems, don't smooth them
+
+When a passage is unclear, contradictory or weak in the original, the translator should not quietly invent a clearer version. Write it on a "source problems" list (chapter, quote, what is unclear) and translate it as written, or flag the choice made. A translation cannot fix an unclear source; smoothing it hides a problem the author needs to see, and it makes the translation drift from the original in ways no one decided. Give the list to the author.
+
 ## Step by step
 
 1. **Freeze the source.** Translate from one fixed file. If the source changes later, record what changed and re-translate only those passages.
 2. **Glossary and language sheet** (rule 1, "Language sheet"). Include who the reader is and how they will read it (phone, print, PDF).
-3. **Translate rewrite-first** (rule 0), a chapter at a time, glossary in every prompt. Keep each chapter in its own file so fixes stay local. Pilot one chapter with a real reader before doing the rest.
-4. **Mechanical checks** (rule 6) on the first build.
-5. **Cold native-editor read** (rule 2), brief below. For a long book, one editor per block of chapters is fine, as long as each is fresh and gets the same brief.
-6. **Fidelity check against the source** (rule 3), brief below.
-7. **Apply notes after checking each one** (rule 4). Fix glossary-level changes everywhere at once.
-8. **Literal-phrase hunt** (rule 5), brief below.
-9. **Rebuild and re-run the mechanical checks.**
-10. **Optional: a new cold editor** to see whether the score and the counts moved. Only if the reader matters enough to pay for another full read.
-11. **Blind test with a real reader.** Put two versions of the same chapter side by side in one PDF, labelled only A and B, in random order, with nothing saying which is new. Ask one question: which would you rather keep reading, and where did you stumble? One native reader who reads for pleasure tells you more than another AI score.
-12. **Report** with the honest limits attached.
+3. **Voice brief** (rule 8), and start the **decisions log** (rule 10) and the **source problems list** (rule 11).
+4. **Translate rewrite-first** (rule 0), a chapter at a time, with the glossary, language sheet, voice brief and decisions log in every prompt. Keep each chapter in its own file so fixes stay local. Pilot one chapter with a real reader before doing the rest.
+5. **Checkpoint after the first few chapters.** Stop after three or four chapters. Run the fidelity check and the read-aloud on them, let the real reader read them, and put every lesson into the language sheet, voice brief and log before translating the rest. Fixing a habit here costs a few chapters; fixing it after the whole book costs the whole book.
+6. **Mechanical checks** (rule 6) on the first build.
+7. **Cold native-editor read** (rule 2), brief below. For a long book, one editor per block of chapters is fine, as long as each is fresh and gets the same brief.
+8. **Fidelity check against the source** (rule 3), brief below.
+9. **Apply notes after checking each one** (rule 4). Fix glossary-level changes everywhere at once.
+10. **Literal-phrase hunt** (rule 5), brief below, and **read-aloud pass** (rule 9).
+11. **Rebuild and re-run the mechanical checks.**
+12. **Optional: a new cold editor** to see whether the score and the counts moved. Only if the reader matters enough to pay for another full read.
+13. **Blind test with a real reader.** Put two versions of the same chapter side by side in one PDF, labelled only A and B, in random order, with nothing saying which is new. Ask two separate questions, because they test two different things: (1) which version is easier to read, and where did you stumble? (that is the translation); (2) do you understand what is happening, and do you want to keep reading? (that is the writing itself, which no translation can fix). One native reader who reads for pleasure tells you more than another AI score.
+14. **Report** with the honest limits attached, and hand the author the source problems list.
 
 ## Briefs
 
@@ -180,7 +198,7 @@ Glossary file, tab-separated: `source term`, `approved translation`, optional `b
 
 ## How much it costs
 
-The expensive steps are full reads: the rewrite, the cold editor, the fidelity check, the literal-phrase hunt, and any second cold read. Each is roughly one or two full reads of the book by a model. Translation plus one round of all three checks is about five full reads. Say the cost before starting, pilot one chapter first, and skip step 10 unless the result matters.
+The expensive steps are full reads: the rewrite, the cold editor, the fidelity check, the literal-phrase hunt, and any second cold read. Each is roughly one or two full reads of the book by a model. Translation plus one round of all three checks is about five full reads. Say the cost before starting, pilot one chapter first, stop at the checkpoint (step 5), and skip step 12 unless the result matters.
 
 ## Honest limits
 
@@ -190,5 +208,6 @@ Say these every time you report a score.
 - **Humour, rhythm and voice are the hardest to check.** The method finds broken sentences. It cannot prove a joke still lands or a character still sounds like themselves. Have a real reader read the funniest and the most emotional chapter.
 - **Scores wobble.** Under about half a point is noise. Report the counts alongside.
 - **Not for legal, medical or official use.** Those need a certified human translator.
+- **A translation cannot fix the original.** If the real reader doesn't follow the story or loses interest, that is usually the writing, not the translation; the source problems list and the reader's second question (step 13) keep the two apart.
 - **Checking does not fix a literal translation.** If the text was translated sentence by sentence, notes and patches lift it a little; rewriting by scene (rule 0) is what changes how it reads.
 - **Before publishing**, have at least one native human reader read it. This method gets a translation to "good enough to enjoy" faster and cheaper; it does not replace that reader.

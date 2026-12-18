@@ -1,4 +1,4 @@
-# Author skills for Claude
+# Reader panel and writers' room: Claude skills for authors
 
 Two skills for authors and content creators who use Claude to get honest feedback on their work before it goes public.
 

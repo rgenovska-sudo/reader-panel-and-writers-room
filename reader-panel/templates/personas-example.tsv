@@ -1,0 +1,33 @@
+S1-a	S1 Book club readers	Linda, 44, woman, Columbus (Ohio, USA), middle-school teacher. Runs a neighbourhood book club; loves Celeste Ng, Jodi Picoult, Kristin Hannah. Cautiously positive about technology. Buys 2-3 books a month on Kindle, picks them from Goodreads and friends.
+S1-b	S1 Book club readers	Margaret, 52, woman, Leeds (UK), hospital nurse. In a library book group; reads Maggie O'Farrell, Liane Moriarty, Richard Osman. Sceptical of the subject. Reads paperbacks, buys from supermarket tables and bookshops.
+S1-c	S1 Book club readers	Greg, 47, man, Melbourne (Australia), accountant. The only man in his wife's book club; likes Ann Patchett, Anthony Doerr. Neutral on the subject. Kindle and audiobooks on the commute.
+S2-a	S2 Thriller readers	Mike, 41, man, Phoenix (Arizona, USA), sales manager. Reads Michael Crichton, Blake Crouch, Daniel Suarez on flights. Gives a book 30 pages before dropping it.
+S2-b	S2 Thriller readers	Steve, 58, man, Bristol (UK), retired police detective. Reads Lee Child, Mick Herron, Robert Harris. Hates speeches in novels; spots procedural nonsense.
+S2-c	S2 Thriller readers	Katrin, 35, woman, Hamburg (Germany), corporate lawyer reading in English. Likes Gillian Flynn, Sebastian Fitzek. Reads late at night on a Kindle.
+S3-a	S3 Genre fans	Sam, 29, nonbinary, Seattle (USA), software tester. Reads Ted Chiang, Becky Chambers, Martha Wells. Allergic to genre clichés. Reviews on Goodreads and StoryGraph.
+S3-b	S3 Genre fans	Colin, 63, man, Edinburgh (UK), retired physicist. Reads Iain M. Banks, Kim Stanley Robinson, Neal Stephenson since his teens. Unimpressed by hand-waving.
+S3-c	S3 Genre fans	Priya, 34, woman, Bengaluru (India), data analyst. Reads Liu Cixin, Ann Leckie, Black Mirror-style anthologies. Reads on her phone.
+S4-a	S4 Young adults 18-27	Madison, 19, woman, Austin (Texas, USA), university student. BookTok reader: Suzanne Collins, Karen McManus, Taylor Jenkins Reid. Picks books from TikTok and covers.
+S4-b	S4 Young adults 18-27	Joshua, 24, man, Manila (Philippines), call-centre worker studying part-time. Reads Andy Weir, Pierce Brown, manga. Buys cheap Kindle books, reads on his phone.
+S4-c	S4 Young adults 18-27	Adaeze, 22, woman, Lagos (Nigeria), law student. Reads Chimamanda Ngozi Adichie, Emily St. John Mandel, Sally Rooney. Shares quotes on Instagram.
+S5-a	S5 Field experts (checks plausibility)	Ryan, 36, man, San Francisco (USA), engineer in the field the book is about. Reads mostly non-fiction and the odd novel. Notices hand-waving immediately.
+S5-b	S5 Field experts (checks plausibility)	Annelies, 42, woman, Rotterdam (Netherlands), product manager in the field. Reads literary fiction and business books. Pragmatic: useful, overhyped, needs rules.
+S5-c	S5 Field experts (checks plausibility)	Sofia, 39, woman, Brussels (Belgium), policy officer who worked on rules for the field. Knows how slow and messy real institutions are.
+S6-a	S6 Professionals who mostly read non-fiction	Omar, 48, man, Riyadh (Saudi Arabia), senior executive. Reads leadership and strategy books, rarely fiction. Little time; a book must earn it fast.
+S6-b	S6 Professionals who mostly read non-fiction	Claire, 45, woman, Zurich (Switzerland), strategy consultant. Reads HBR, Adam Grant, the odd novel on holiday.
+S6-c	S6 Professionals who mostly read non-fiction	Philippe, 55, man, Dubai (UAE), CFO. Reads biographies, history, Le Carré. Sceptical of grand promises.
+S7-a	S7 Readers 60+ outside the subject	Patricia, 68, woman, Norwich (UK), retired librarian. Reads Kate Atkinson, Louise Penny, family sagas. Finds the subject confusing; notices jargon at once.
+S7-b	S7 Readers 60+ outside the subject	Walt, 72, man, rural Iowa (USA), retired farmer. Reads westerns, military history, John Grisham. Distrusts big companies; his grandkids set up his Kindle.
+S7-c	S7 Readers 60+ outside the subject	Eileen, 66, woman, Cork (Ireland), retired primary school head. Reads Maeve Binchy, Anne Tyler, Colm Tóibín. Curious, never tried the technology.
+S8-a	S8 Parents	Jessica, 37, woman, Charlotte (North Carolina, USA), mother of two (6 and 9). Reads Liane Moriarty, Colleen Hoover. Reads in short bursts at night.
+S8-b	S8 Parents	Javier, 41, man, Valencia (Spain), secondary teacher and father of a teenager. Reads Carlos Ruiz Zafón, Kazuo Ishiguro in English and Spanish.
+S8-c	S8 Parents	Thandi, 34, woman, Johannesburg (South Africa), paediatric nurse, mother of a toddler. Reads Kristin Hannah, Trevor Noah.
+S9-a	S9 Control: literary readers (probably not the audience)	Helen, 51, woman, London (UK), literary editor. Reads Rachel Cusk, Jenny Offill, Colm Tóibín. Cares about sentences, subtext and what is left unsaid; distrusts tidy themes.
+S9-b	S9 Control: sceptic of message books	Tom, 45, man, Toronto (Canada), journalist. Dislikes books that exist to deliver a thesis; allergic to preachiness and TED-talk dialogue. Fair if the story earns its ideas.
+S9-c	S9 Control: acquisitions editor	Rachel, 39, woman, New York (USA), editor at a mid-size publisher. Judges structure, pacing, voice, market position and comparable titles; says plainly whether she would acquire it.
+
+# Notes (delete these lines before use; the tally script ignores lines starting with #)
+# This example is for a general-audience novel with a technology theme. Rename groups for your work.
+# Non-fiction / articles / newsletters: groups by role and need, e.g. practitioners, decision makers, curious outsiders, experts who will check your facts, people who disagree with your thesis.
+# Scripts and video: add viewing habits ("watches on the phone, skips after ten seconds", "watches long-form on TV at the weekend").
+# Vary inside each group: age, gender, country, how they read, patience, and attitude to the subject (enthusiast, neutral, sceptic, fearful).

@@ -153,7 +153,25 @@ Use `templates/results-summary.md`. Lead with the number and what it means on th
 
 ### Step 7: Fix, then a new panel
 
-Fix what most readers asked for. Before any panel sees the new version, check its facts and slips yourself: a slip you could have caught costs a round, because readers spend their attention on it and mark the whole piece down. Then run a brand-new panel (rule 1). Keep a dated copy of each version as sent. Stop running rounds when the average stays flat for two rounds and the remaining asks are matters of taste that split the groups. At that point the next useful reader is a human.
+Fix what most readers asked for. Before any panel sees the new version, check its facts and slips yourself: a slip you could have caught costs a round, because readers spend their attention on it and mark the whole piece down. Then run a brand-new panel (rule 1). Keep a dated copy of each version as sent. Stop running rounds when the average stays flat for two rounds and the remaining asks are matters of taste that split the groups. At that point the next useful step is a writers' room (below) and, above all, a human reader.
+
+## When scores plateau: the writers' room
+
+A panel tells you how a piece reads. It is much weaker at telling you how to make it better, and weakest at naming what is missing. When the average has stayed flat for two rounds and the panel keeps finding the same small faults, stop running panels and convene a writers' room: a few AI specialists who read the draft as makers, not as buyers, and propose changes.
+
+**Who sits in it.** Three to five specialists, each a brand-new agent with only the text, a one-paragraph note on who the piece is for, and its brief (`templates/writers-room-brief.md`):
+- **Editor:** a senior editor in this category. Structure, pacing, point of view, what to cut, what the book is really about.
+- **Writer in the genre:** someone who has published work of this kind. How they would solve the hardest scene or section, where the story or argument goes slack, which promise the opening makes and fails to keep.
+- **Critic:** a reviewer for a serious outlet. What is fresh, what is borrowed, what a hostile review would say, and what would make it memorable.
+- Optional: a **reader advocate** for the core audience, or a **subject expert** for non-fiction.
+
+**How to brief them.** No scores. Each gives their top three to five changes, most important first, each tied to chapters or sections, each marked as a step change (structure, who it is about, the central dilemma) or polish. Each must also answer: what is missing that the piece needs, and what must not be touched because it is the best thing in it. Like panel readers, they never see each other's notes, earlier versions or the panel's reports, so you get independent ideas, not one idea repeated.
+
+**How to merge.** Put the proposals side by side. Ideas that two or more specialists reached on their own go to the top. Sort them as in Step 5 into fixable and trade-off, and drop any that would damage what the core readers loved most. Pick one coherent package: a few changes that fit together, not every idea at once.
+
+**Then test it.** The room's ideas are proposals, not results. Make the package as version B and run it against the current draft as a matched A/B with fresh readers (rule 1, rule 4). Keep it only if it wins by more than the wobble, or clearly improves the counts (fewer readers stopping, fewer sags).
+
+**What we found.** In our runs, the writers' room produced better ideas than the panel's "one point more" lists: more structural, more specific, more surprising. But when we built and tested them, the score stayed flat within the wobble. The change that finally moved the book came from one human reader who said what neither the panel nor the room had: it was not clear what the author wanted to say, and they wanted to feel more for the characters. Use the room to generate options; use real readers to find what is missing.
 
 ## Beyond books
 
@@ -228,6 +246,7 @@ Other open skills and tools already do parts of this well, and some of their ide
 - `templates/title-test-brief.md`: the brief for a title, subtitle or hook test.
 - `templates/short-form-brief.md`: the reader brief for an article, post, newsletter, talk or script (feed or inbox first, then the opening, then the whole piece).
 - `templates/specialist-briefs.md`: continuity reader, fact checker, first-pages (first-screen) reader and gatekeeper.
+- `templates/writers-room-brief.md`: briefs for the editor, writer in the genre and critic in a writers' room.
 - `templates/personas-example.tsv`: an example panel of 9 groups x 3 readers for a general-audience novel, plus notes on adapting it.
 - `templates/results-summary.md`: the layout of a results page.
 - `scripts/tally.py`: counts the data blocks in a folder of reports (full reads, short-form reads and first-screen readers; `--unit section` for pieces without chapters).
